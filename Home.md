@@ -1,1 +1,3 @@
 Read more at https://en.wikipedia.org/wiki/BMP_file_format
+
+First, you need to use the Teledyne Dalsa Sapera CamExpert (link: https://www.teledynedalsa.com/imaging/products/software/sapera/lt/) to take a picture with the camera (on Windows platform only), then save the BMP file and feed the file path to the program. Note that you MUST set the camera setting to take Bayer images (not RGB). If you have any trouble connecting the camera, use the Sapera Networking Configuration Tool to recover the camera before lauching CamExpert.
